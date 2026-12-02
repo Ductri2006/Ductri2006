@@ -1,6 +1,6 @@
 <svg width="912" height="178" viewBox="0 0 912 178" xmlns="http://www.w3.org/2000/svg">
   <title>Ductri2006 — Mario Contribution Graph</title>
-  <desc>Real GitHub contributions for Ductri2006 from 2025-11-30 to 2026-12-01; total 370. Adapted from sapthesh/Mario-Contribution-Graph.</desc>
+  <desc>Real GitHub contributions for Ductri2006 from 2025-11-30 to 2026-12-02; total 419. Adapted from sapthesh/Mario-Contribution-Graph.</desc>
   <style>
     .bg { fill: #87CEEB; }
     .empty { fill: rgba(255,255,255,0.2); rx: 2; ry: 2; }
@@ -442,12 +442,12 @@
   <rect x="404" y="82" width="10" height="10" class="empty" />
   <rect x="404" y="96" width="10" height="10" class="lvl1" />
   <rect x="404" y="110" width="10" height="10" class="empty" />
-  <rect x="404" y="124" width="10" height="10" class="lvl2" />
+  <rect x="404" y="124" width="10" height="10" class="lvl1" />
   <rect x="418" y="40" width="10" height="10" class="empty" />
-  <rect x="418" y="54" width="10" height="10" class="lvl4" />
+  <rect x="418" y="54" width="10" height="10" class="lvl2" />
   <rect x="418" y="68" width="10" height="10" class="lvl1" />
   <rect x="418" y="82" width="10" height="10" class="lvl1" />
-  <rect x="418" y="96" width="10" height="10" class="lvl3" />
+  <rect x="418" y="96" width="10" height="10" class="lvl2" />
   <rect x="418" y="110" width="10" height="10" class="empty" />
   <rect x="418" y="124" width="10" height="10" class="empty" />
   <rect x="432" y="40" width="10" height="10" class="empty" />
@@ -458,23 +458,23 @@
   <rect x="432" y="110" width="10" height="10" class="empty" />
   <rect x="432" y="124" width="10" height="10" class="empty" />
   <rect x="446" y="40" width="10" height="10" class="empty" />
-  <rect x="446" y="54" width="10" height="10" class="lvl2" />
+  <rect x="446" y="54" width="10" height="10" class="lvl1" />
   <rect x="446" y="68" width="10" height="10" class="empty" />
-  <rect x="446" y="82" width="10" height="10" class="lvl3" />
+  <rect x="446" y="82" width="10" height="10" class="lvl2" />
   <rect x="446" y="96" width="10" height="10" class="lvl1" />
   <rect x="446" y="110" width="10" height="10" class="empty" />
-  <rect x="446" y="124" width="10" height="10" class="lvl3" />
+  <rect x="446" y="124" width="10" height="10" class="lvl2" />
   <rect x="460" y="40" width="10" height="10" class="lvl1" />
-  <rect x="460" y="54" width="10" height="10" class="lvl4" />
+  <rect x="460" y="54" width="10" height="10" class="lvl2" />
   <rect x="460" y="68" width="10" height="10" class="lvl1" />
   <rect x="460" y="82" width="10" height="10" class="lvl1" />
-  <rect x="460" y="96" width="10" height="10" class="lvl3" />
+  <rect x="460" y="96" width="10" height="10" class="lvl2" />
   <rect x="460" y="110" width="10" height="10" class="lvl2" />
-  <rect x="460" y="124" width="10" height="10" class="lvl4" />
-  <rect x="474" y="40" width="10" height="10" class="lvl2" />
+  <rect x="460" y="124" width="10" height="10" class="lvl2" />
+  <rect x="474" y="40" width="10" height="10" class="lvl1" />
   <rect x="474" y="54" width="10" height="10" class="lvl2" />
   <rect x="474" y="68" width="10" height="10" class="empty" />
-  <rect x="474" y="82" width="10" height="10" class="lvl2" />
+  <rect x="474" y="82" width="10" height="10" class="lvl1" />
   <rect x="474" y="96" width="10" height="10" class="lvl1" />
   <rect x="474" y="110" width="10" height="10" class="empty" />
   <rect x="474" y="124" width="10" height="10" class="empty" />
@@ -484,24 +484,24 @@
   <rect x="488" y="82" width="10" height="10" class="empty" />
   <rect x="488" y="96" width="10" height="10" class="empty" />
   <rect x="488" y="110" width="10" height="10" class="empty" />
-  <rect x="488" y="124" width="10" height="10" class="lvl2" />
-  <rect x="502" y="40" width="10" height="10" class="lvl3" />
+  <rect x="488" y="124" width="10" height="10" class="lvl1" />
+  <rect x="502" y="40" width="10" height="10" class="lvl2" />
   <rect x="502" y="54" width="10" height="10" class="empty" />
   <rect x="502" y="68" width="10" height="10" class="empty" />
   <rect x="502" y="82" width="10" height="10" class="empty" />
   <rect x="502" y="96" width="10" height="10" class="lvl1" />
   <rect x="502" y="110" width="10" height="10" class="empty" />
-  <rect x="502" y="124" width="10" height="10" class="lvl4" />
-  <rect x="516" y="40" width="10" height="10" class="lvl2" />
-  <rect x="516" y="54" width="10" height="10" class="lvl3" />
+  <rect x="502" y="124" width="10" height="10" class="lvl2" />
+  <rect x="516" y="40" width="10" height="10" class="lvl1" />
+  <rect x="516" y="54" width="10" height="10" class="lvl2" />
   <rect x="516" y="68" width="10" height="10" class="lvl1" />
   <rect x="516" y="82" width="10" height="10" class="empty" />
   <rect x="516" y="96" width="10" height="10" class="lvl1" />
   <rect x="516" y="110" width="10" height="10" class="empty" />
   <rect x="516" y="124" width="10" height="10" class="lvl1" />
-  <rect x="530" y="40" width="10" height="10" class="lvl4" />
-  <rect x="530" y="54" width="10" height="10" class="lvl4" />
-  <rect x="530" y="68" width="10" height="10" class="lvl3" />
+  <rect x="530" y="40" width="10" height="10" class="lvl2" />
+  <rect x="530" y="54" width="10" height="10" class="lvl3" />
+  <rect x="530" y="68" width="10" height="10" class="lvl2" />
   <rect x="530" y="82" width="10" height="10" class="empty" />
   <rect x="530" y="96" width="10" height="10" class="empty" />
   <rect x="530" y="110" width="10" height="10" class="empty" />
@@ -550,7 +550,7 @@
   <rect x="614" y="124" width="10" height="10" class="empty" />
   <rect x="628" y="40" width="10" height="10" class="lvl1" />
   <rect x="628" y="54" width="10" height="10" class="lvl1" />
-  <rect x="628" y="68" width="10" height="10" class="lvl2" />
+  <rect x="628" y="68" width="10" height="10" class="lvl1" />
   <rect x="628" y="82" width="10" height="10" class="lvl1" />
   <rect x="628" y="96" width="10" height="10" class="lvl1" />
   <rect x="628" y="110" width="10" height="10" class="lvl1" />
@@ -562,13 +562,13 @@
   <rect x="642" y="96" width="10" height="10" class="empty" />
   <rect x="642" y="110" width="10" height="10" class="lvl1" />
   <rect x="642" y="124" width="10" height="10" class="lvl1" />
-  <rect x="656" y="40" width="10" height="10" class="lvl2" />
+  <rect x="656" y="40" width="10" height="10" class="lvl1" />
   <rect x="656" y="54" width="10" height="10" class="lvl1" />
   <rect x="656" y="68" width="10" height="10" class="lvl1" />
   <rect x="656" y="82" width="10" height="10" class="empty" />
   <rect x="656" y="96" width="10" height="10" class="empty" />
   <rect x="656" y="110" width="10" height="10" class="lvl1" />
-  <rect x="656" y="124" width="10" height="10" class="lvl2" />
+  <rect x="656" y="124" width="10" height="10" class="lvl1" />
   <rect x="670" y="40" width="10" height="10" class="empty" />
   <rect x="670" y="54" width="10" height="10" class="empty" />
   <rect x="670" y="68" width="10" height="10" class="empty" />
@@ -599,7 +599,7 @@
   <rect x="712" y="124" width="10" height="10" class="empty" />
   <rect x="726" y="40" width="10" height="10" class="empty" />
   <rect x="726" y="54" width="10" height="10" class="empty" />
-  <rect x="726" y="68" width="10" height="10" class="lvl2" />
+  <rect x="726" y="68" width="10" height="10" class="lvl1" />
   <rect x="726" y="82" width="10" height="10" class="empty" />
   <rect x="726" y="96" width="10" height="10" class="empty" />
   <rect x="726" y="110" width="10" height="10" class="lvl1" />
@@ -607,7 +607,7 @@
   <rect x="740" y="40" width="10" height="10" class="lvl1" />
   <rect x="740" y="54" width="10" height="10" class="lvl1" />
   <rect x="740" y="68" width="10" height="10" class="empty" />
-  <rect x="740" y="82" width="10" height="10" class="lvl3" />
+  <rect x="740" y="82" width="10" height="10" class="lvl2" />
   <rect x="740" y="96" width="10" height="10" class="empty" />
   <rect x="740" y="110" width="10" height="10" class="lvl1" />
   <rect x="740" y="124" width="10" height="10" class="empty" />
@@ -616,11 +616,12 @@
   <rect x="754" y="68" width="10" height="10" class="empty" />
   <rect x="754" y="82" width="10" height="10" class="empty" />
   <rect x="754" y="96" width="10" height="10" class="lvl1" />
-  <rect x="754" y="110" width="10" height="10" class="lvl2" />
-  <rect x="754" y="124" width="10" height="10" class="lvl4" />
-  <rect x="768" y="40" width="10" height="10" class="lvl3" />
-  <rect x="768" y="54" width="10" height="10" class="lvl3" />
-  <rect x="768" y="68" width="10" height="10" class="empty" />
+  <rect x="754" y="110" width="10" height="10" class="lvl1" />
+  <rect x="754" y="124" width="10" height="10" class="lvl2" />
+  <rect x="768" y="40" width="10" height="10" class="lvl2" />
+  <rect x="768" y="54" width="10" height="10" class="lvl2" />
+  <rect x="768" y="68" width="10" height="10" class="lvl2" />
+  <rect x="768" y="82" width="10" height="10" class="lvl4" />
   <g transform="translate(82, 95)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.085;0.115;1" dur="20s" repeatCount="indefinite" />
@@ -663,52 +664,10 @@
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(418, 42)">
+  <g transform="translate(768, 70)">
     <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.482;0.512;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.482;0.512;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(460, 42)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.531;0.561;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.531;0.561;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(460, 112)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.531;0.561;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.531;0.561;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(502, 112)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.581;0.611;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.581;0.611;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(530, 28)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(530, 42)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(754, 112)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.878;0.908;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.878;0.908;1" dur="20s" repeatCount="indefinite" />
+      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.895;0.925;1" dur="20s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.895;0.925;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
