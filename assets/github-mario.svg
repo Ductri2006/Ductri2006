@@ -1,6 +1,6 @@
 <svg width="912" height="178" viewBox="0 0 912 178" xmlns="http://www.w3.org/2000/svg">
   <title>Ductri2006 — Mario Contribution Graph</title>
-  <desc>Real GitHub contributions for Ductri2006 from 2025-11-30 to 2026-12-04; total 461. Adapted from sapthesh/Mario-Contribution-Graph.</desc>
+  <desc>Real GitHub contributions for Ductri2006 from 2025-11-30 to 2026-12-04; total 480. Adapted from sapthesh/Mario-Contribution-Graph.</desc>
   <style>
     .bg { fill: #87CEEB; }
     .empty { fill: rgba(255,255,255,0.2); rx: 2; ry: 2; }
@@ -463,16 +463,16 @@
   <rect x="446" y="82" width="10" height="10" class="lvl3" />
   <rect x="446" y="96" width="10" height="10" class="lvl1" />
   <rect x="446" y="110" width="10" height="10" class="empty" />
-  <rect x="446" y="124" width="10" height="10" class="lvl4" />
+  <rect x="446" y="124" width="10" height="10" class="lvl3" />
   <rect x="460" y="40" width="10" height="10" class="lvl1" />
   <rect x="460" y="54" width="10" height="10" class="lvl4" />
   <rect x="460" y="68" width="10" height="10" class="lvl1" />
   <rect x="460" y="82" width="10" height="10" class="lvl1" />
   <rect x="460" y="96" width="10" height="10" class="lvl3" />
-  <rect x="460" y="110" width="10" height="10" class="lvl3" />
+  <rect x="460" y="110" width="10" height="10" class="lvl2" />
   <rect x="460" y="124" width="10" height="10" class="lvl4" />
   <rect x="474" y="40" width="10" height="10" class="lvl2" />
-  <rect x="474" y="54" width="10" height="10" class="lvl3" />
+  <rect x="474" y="54" width="10" height="10" class="lvl2" />
   <rect x="474" y="68" width="10" height="10" class="empty" />
   <rect x="474" y="82" width="10" height="10" class="lvl2" />
   <rect x="474" y="96" width="10" height="10" class="lvl1" />
@@ -551,7 +551,7 @@
   <rect x="628" y="40" width="10" height="10" class="lvl1" />
   <rect x="628" y="54" width="10" height="10" class="lvl1" />
   <rect x="628" y="68" width="10" height="10" class="lvl2" />
-  <rect x="628" y="82" width="10" height="10" class="lvl2" />
+  <rect x="628" y="82" width="10" height="10" class="lvl1" />
   <rect x="628" y="96" width="10" height="10" class="lvl1" />
   <rect x="628" y="110" width="10" height="10" class="lvl1" />
   <rect x="628" y="124" width="10" height="10" class="empty" />
@@ -602,12 +602,12 @@
   <rect x="726" y="68" width="10" height="10" class="lvl2" />
   <rect x="726" y="82" width="10" height="10" class="empty" />
   <rect x="726" y="96" width="10" height="10" class="empty" />
-  <rect x="726" y="110" width="10" height="10" class="lvl2" />
+  <rect x="726" y="110" width="10" height="10" class="lvl1" />
   <rect x="726" y="124" width="10" height="10" class="empty" />
   <rect x="740" y="40" width="10" height="10" class="lvl1" />
   <rect x="740" y="54" width="10" height="10" class="lvl1" />
   <rect x="740" y="68" width="10" height="10" class="empty" />
-  <rect x="740" y="82" width="10" height="10" class="lvl4" />
+  <rect x="740" y="82" width="10" height="10" class="lvl3" />
   <rect x="740" y="96" width="10" height="10" class="empty" />
   <rect x="740" y="110" width="10" height="10" class="lvl1" />
   <rect x="740" y="124" width="10" height="10" class="empty" />
@@ -673,13 +673,6 @@
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
-  <g transform="translate(446, 112)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.515;0.545;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.515;0.545;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
   <g transform="translate(460, 42)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.531;0.561;1" dur="20s" repeatCount="indefinite" />
@@ -712,13 +705,6 @@
     <g>
       <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.614;0.644;1" dur="20s" repeatCount="indefinite" />
-      <use href="#coin" x="0" y="0" />
-    </g>
-  </g>
-  <g transform="translate(740, 70)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0,0; 0,0; 0,-20; 0,-20" keyTimes="0;0.862;0.892;1" dur="20s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.862;0.892;1" dur="20s" repeatCount="indefinite" />
       <use href="#coin" x="0" y="0" />
     </g>
   </g>
